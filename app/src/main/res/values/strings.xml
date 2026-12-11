@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">OpticStack</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_desc">OpticStack sweeps your camera lens across its entire focal range and fuses multi-frame clarity bursts directly on-device.</string>
+    <string name="grant_camera_access">Enable Camera</string>
+    <string name="import_photos_cta">Import Burst from Photos</string>
+    <string name="mode_full_focus">Full Focus</string>
+    <string name="mode_macro_stack">Macro</string>
+    <string name="mode_ultra_clarity">Ultra Clarity</string>
+    <string name="mode_custom_bracket">A–B Bracket</string>
+    <string name="pipeline_fast_stream">Fast Stream</string>
+    <string name="pipeline_max_sensor">Max Sensor</string>
+    <string name="capture_shutter_cd">Start focus stack capture</string>
+    <string name="cancel_capture_cd">Cancel focus stack capture</string>
+    <string name="open_gallery_cd">Open stacked photo gallery</string>
+    <string name="switch_camera_cd">Switch camera lens</string>
+    <string name="toggle_peaking_cd">Toggle live focus peaking</string>
+    <string name="toggle_settings_cd">Open optical lab settings</string>
+    <string name="import_photos_cd">Import photos to focus stack</string>
+    <string name="gallery_title">OpticStack Lab</string>
+    <string name="gallery_empty_title">No Focus Stacks Yet</string>
+    <string name="gallery_empty_desc">Capture a full-range focus sweep or import burst photos from your gallery to fuse crystal-sharp, low-noise results.</string>
+    <string name="inspector_title">Stack Inspector</string>
+    <string name="view_stacked">Stacked</string>
+    <string name="view_compare">Compare</string>
+    <string name="view_depth">Depth Map</string>
+    <string name="label_before">Single Raw</string>
+    <string name="label_after">OpticStack</string>
+    <string name="share_photo">Share</string>
+    <string name="delete_stack">Delete</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="settings_title">Optical Pipeline Lab</string>
+    <string name="saved_to_gallery">Saved to Pictures/OpticStack</string>
+    <string name="set_near_point">Set A</string>
+    <string name="set_far_point">Set B</string>
+    <string name="reset_full_range">Full</string>
+</resources>
